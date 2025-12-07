@@ -1,0 +1,16 @@
+﻿@page
+@model LoginPage.Pages.LoginModel
+@{
+}
+
+<div id="box"; class="text-center">
+    <h2>Log in</h2>
+    <form method="post">
+        <p>Username:</p>
+        <input name="username" asp-for="Username"/>
+        <p>Password:</p>
+        <input type="password" name="loginPassword" asp-for="Password" />
+        <br><br>
+        <input type="submit" />
+    </form>
+</div>

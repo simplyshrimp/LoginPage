@@ -1,0 +1,32 @@
+﻿html {
+
+}
+
+#head {
+    background-color: #fabbbb;
+}
+
+#foot {
+    background-color: #ccccff;
+}
+
+body {
+    font-family: "Nunito", sans-serif;
+    background: linear-gradient(to top, #ccccff 0%, #ffcccc 100%);
+}
+
+#welcometitle {
+    background-color: transparent;
+}
+
+#box {
+    background: linear-gradient(to top left, #ffcccc 0%, #ffffff 80%);
+    margin: auto;
+    max-width: 300px;
+    height: 260px;
+    border-style: solid;
+    border-color: #ffcccc;
+    border-radius: 5px;
+}
+
+
